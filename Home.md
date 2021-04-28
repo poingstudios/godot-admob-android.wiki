@@ -6,6 +6,6 @@ Here you will find all information about how the plugin and how use properly.
 
 ## Topics:
 
-- [Getting Started]()
+- [Getting Started](https://github.com/Poing-Studios/Godot-AdMob-Android-iOS/wiki/Getting-Started)
 - [Android]()
 - [iOS]()
