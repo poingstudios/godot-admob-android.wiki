@@ -68,3 +68,8 @@ MobileAds.show_rewarded()
 - ![API Scene](https://i.imgur.com/MkjVVRD.png)
 3. We do not recommend you change the code inside the folder `./admob_api/`, if possible just change the script variables, but never their functions or parameters, only do this if you are developing the plugin, if somethings is not working open an [Issue](https://github.com/Poing-Studios/Godot-AdMob-Android-iOS/issues/new/choose) or a [Discussion](discussions).
 4. The API just helps you to access the methods of plugin on Android and iOS, the API is not the AdMob itself, the plugin it is.
+
+
+<a href="AdMob-API"> <img align="left" src="https://icons.veryicon.com/png/System/Longhorn%20R2/Back%20Button.png" width="100"> </a>
+
+<a href="Android"> <img align="right" src="https://images.vexels.com/media/users/3/140916/isolated/preview/15672db1f54c81a30299883644b7327f-orange-round-next-button-by-vexels.png" width="100"> </a>
