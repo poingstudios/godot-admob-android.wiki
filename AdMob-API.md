@@ -61,7 +61,10 @@ MobileAds.show_interstitial() #shows the interstitial and rewarded ad
 MobileAds.show_rewarded()	
 ```
 
-## Note
+## API Reference
+Go check the references of API such as methods and signals, go [here](API-Reference).
+
+## Notes
 
 1. The `AdMob API` will not work until you do not install the Android or iOS Plugin. (next steps)
 2. AdMob is enabled by default, you can disable it in `res://admob_api/MobileAds.tscn` by changing the script variables or the scene code: `res://admob_api/MobileAds.gd`, changing the `admob_enabled = true` variable to `admob_enabled = false`.
