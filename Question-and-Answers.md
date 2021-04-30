@@ -17,7 +17,7 @@ In other words, we will only have one unique instance of AdMob and will be acces
 
 And why `AutoLoad`? 
 
-To the node `MobileAds` accessible from all Godot Project so we can call any method easily.
+To the node `MobileAds` be accessible from all Godot Project so we can call any method easily.
 
 Read more here: https://docs.godotengine.org/en/stable/getting_started/step_by_step/singletons_autoload.html
 
