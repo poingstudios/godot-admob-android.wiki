@@ -5,7 +5,7 @@ Here you will find all information about how the plugin and how use properly.
 <img align="right" src="https://i.imgur.com/T3Beai0.png" height="300">
 
 ### Topics:
-- [Getting Started](ttps://github.com/Poing-Studios/Godot-AdMob-Android-iOS/wiki/Getting-Started)
+- [Getting Started](Getting-Started)
 - [AdMob-API](AdMob-API)
 - [Android-Plugin](Android-Plugin)
 - [iOS-Plugin](iOS-Plugin)
