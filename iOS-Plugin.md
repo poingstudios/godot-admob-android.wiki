@@ -49,8 +49,10 @@ cd ios
 Object *obj = ObjectDB::get_instance(instanceId);
 obj->call_deferred("_on_AdMob_interstitial_opened");
 ```
-
+- The configs files are located on: `./ios/plugin/admob/config/admob.gdip`.
+- To know how to change the `.gdip` properly and know more about iOS Plugin we recommend you read the docs of Godot: https://docs.godotengine.org/en/stable/tutorials/platform/ios/ios_plugin.html
+- The docs of AdMob used for develop is this: https://developers.google.com/admob/ios/quick-start.
 
 <a href="Android-Plugin"> <img align="left" src="https://icons.veryicon.com/png/System/Longhorn%20R2/Back%20Button.png" width="100"> </a>
 
-<a href=""> <img align="right" src="https://images.vexels.com/media/users/3/140916/isolated/preview/15672db1f54c81a30299883644b7327f-orange-round-next-button-by-vexels.png" width="100"> </a>
+<a href="EU-consent"> <img align="right" src="https://images.vexels.com/media/users/3/140916/isolated/preview/15672db1f54c81a30299883644b7327f-orange-round-next-button-by-vexels.png" width="100"> </a>
