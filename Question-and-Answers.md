@@ -20,3 +20,17 @@ And why `AutoLoad`?
 To the node `MobileAds` accessible from all Godot Project so we can call any method easily.
 
 Read more here: https://docs.godotengine.org/en/stable/getting_started/step_by_step/singletons_autoload.html
+
+## 4. Why my real ads are now showing?
+This probably is not fault of Plugin, if the tests ads are working them the real ads will appear in one time, theres is a lot of causes for this, check here: https://support.google.com/admob/answer/9469204?hl=en
+
+One good think you need to know: New iOS apps will not show Google ads until they’re listed in the Apple App Store.
+
+To list on Apple App Store faster, open a conversation here: https://groups.google.com/g/google-admob-ads-sdk/
+
+## 5. I need to use EU consent / UMP?
+It depends of your app, if you want to publish your app to countries from [European Economic Area (EEA)](https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:European_Economic_Area_(EEA)), them the answer is **YES**, if not, it's ok to not have.
+
+
+
+<a href="EU-consent"> <img align="left" src="https://icons.veryicon.com/png/System/Longhorn%20R2/Back%20Button.png" width="100"> </a>
