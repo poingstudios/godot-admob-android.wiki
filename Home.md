@@ -7,6 +7,7 @@ Here you will find all information about how the plugin works and how use proper
 ### Topics:
 - [Getting Started](Getting-Started)
 - [AdMob-API](AdMob-API)
+- [API-Reference](API-Reference)
 - [Android-Plugin](Android-Plugin)
 - [iOS-Plugin](iOS-Plugin)
 - [EU consent / UMP](EU-consent)
