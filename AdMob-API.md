@@ -71,6 +71,7 @@ Go check the references of API such as methods and signals, go [here](API-Refere
 - ![API Scene](https://i.imgur.com/MkjVVRD.png)
 3. We do not recommend you change the code inside the folder `./admob_api/`, if possible just change the script variables, but never their functions or parameters, only do this if you are developing the plugin, if somethings is not working open an [Issue](https://github.com/Poing-Studios/Godot-AdMob-Android-iOS/issues/new/choose) or a [Discussion](discussions).
 4. The API just helps you to access the methods of plugin on Android and iOS, the API is not the AdMob itself, the plugin it is.
+5. Exists an [AdMob API](https://developers.google.com/admob/api) offered by AdMob, but this API is for you access your AdMob account information via REST API, you can use that directly on [Godot](https://docs.godotengine.org/pt_BR/stable/tutorials/networking/http_request_class.html).
 
 
 <a href="Getting-Started"> <img align="left" src="https://icons.veryicon.com/png/System/Longhorn%20R2/Back%20Button.png" width="100"> </a>
