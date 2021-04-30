@@ -58,3 +58,8 @@ GodotLib.calldeferred(aInstanceId, "_on_AdMob_banner_failed_to_load", new Object
 - If you want to add or change something of `AndroidManifest.xml`, is located here: `./android/admob/admob/src/main/AndroidManifest.xml`
 - We strong recommend you read how to create Android plugins: https://docs.godotengine.org/pt_BR/stable/tutorials/plugins/android/android_plugin.html
 - The docs of AdMob used for develop is this: https://developers.google.com/admob/android/quick-start.
+
+
+<a href="Android-Plugin"> <img align="left" src="https://icons.veryicon.com/png/System/Longhorn%20R2/Back%20Button.png" width="100"> </a>
+
+<a href="iOS-Plugin"> <img align="right" src="https://images.vexels.com/media/users/3/140916/isolated/preview/15672db1f54c81a30299883644b7327f-orange-round-next-button-by-vexels.png" width="100"> </a>
