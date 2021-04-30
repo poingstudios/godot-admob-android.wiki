@@ -49,7 +49,7 @@ cd ios
 Object *obj = ObjectDB::get_instance(instanceId);
 obj->call_deferred("_on_AdMob_interstitial_opened");
 ```
-- The configs files are located on: `./ios/plugin/admob/config/admob.gdip`.
+- The configs files are located on: `./ios/plugin/admob/config/` folder.
 - To know how to change the `.gdip` properly and know more about iOS Plugin we recommend you read the docs of Godot: https://docs.godotengine.org/en/stable/tutorials/platform/ios/ios_plugin.html
 - The docs of AdMob used for develop is this: https://developers.google.com/admob/ios/quick-start.
 
