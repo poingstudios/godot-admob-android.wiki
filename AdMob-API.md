@@ -70,6 +70,6 @@ MobileAds.show_rewarded()
 4. The API just helps you to access the methods of plugin on Android and iOS, the API is not the AdMob itself, the plugin it is.
 
 
-<a href="AdMob-API"> <img align="left" src="https://icons.veryicon.com/png/System/Longhorn%20R2/Back%20Button.png" width="100"> </a>
+<a href="../"> <img align="left" src="https://icons.veryicon.com/png/System/Longhorn%20R2/Back%20Button.png" width="100"> </a>
 
 <a href="Android-Plugin"> <img align="right" src="https://images.vexels.com/media/users/3/140916/isolated/preview/15672db1f54c81a30299883644b7327f-orange-round-next-button-by-vexels.png" width="100"> </a>
