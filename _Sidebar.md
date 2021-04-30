@@ -8,3 +8,4 @@
 - [Android-Plugin](https://github.com/Poing-Studios/Godot-AdMob-Android-iOS/wiki/Android-Plugin)
 - [iOS-Plugin](https://github.com/Poing-Studios/Godot-AdMob-Android-iOS/wiki/iOS-Plugin)
 - [EU consent / UMP](https://github.com/Poing-Studios/Godot-AdMob-Android-iOS/wiki/EU-consent)
+- [Question-and-Answers](https://github.com/Poing-Studios/Godot-AdMob-Android-iOS/wiki/Question-and-Answers)
