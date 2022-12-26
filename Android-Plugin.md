@@ -56,7 +56,7 @@ public void load_banner(final String pAdUnitId, final int pPosition, final Strin
 GodotLib.calldeferred(aInstanceId, "_on_AdMob_banner_failed_to_load", new Object[]{adError.getCode()});
 ```
 - If you want to add or change something of `AndroidManifest.xml`, is located here: `./android/admob/admob/src/main/AndroidManifest.xml`
-- We strong recommend you read how to create Android plugins: https://docs.godotengine.org/pt_BR/stable/tutorials/plugins/android/android_plugin.html
+- We strong recommend you read how to create Android plugins: https://docs.godotengine.org/en/stable/tutorials/platform/android/android_plugin.html
 - The docs of AdMob used for develop is this: https://developers.google.com/admob/android/quick-start.
 
 
